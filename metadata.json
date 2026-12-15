@@ -1,0 +1,6 @@
+{
+  "name": "Landmark Dine & Bar",
+  "description": "Luxury dining and bar destination at Kohinoor Square, Dadar West, Mumbai. Explore our curated multi-cuisine menu, atmosphere gallery, table enquiry system, and location guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
